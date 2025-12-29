@@ -1,0 +1,16 @@
+# Pacman Reborn
+
+**Pacman Reborn** is a Pacman remake built using **Raylib** in C++.
+
+---
+
+## Description
+
+This is a redesigned version of the classic Pacman game, featuring:
+
+- Multiple maps to choose from.
+- A timer to track gameplay duration.
+- Simple graphical user interface with buttons.
+- Keyboard controls for gameplay.
+
+---
